@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3F9256702F8057B100E806CF /* CoreData.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3F92566F2F8057B100E806CF /* CoreData.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		3F9256462F80454100E806CF /* BookSearchApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BookSearchApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3F92566F2F8057B100E806CF /* CoreData.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreData.framework; path = System/Library/Frameworks/CoreData.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +28,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3F9256702F8057B100E806CF /* CoreData.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +39,7 @@
 			isa = PBXGroup;
 			children = (
 				3F9256482F80454100E806CF /* BookSearchApp */,
+				3F92566E2F8057B100E806CF /* Frameworks */,
 				3F9256472F80454100E806CF /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +50,14 @@
 				3F9256462F80454100E806CF /* BookSearchApp.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		3F92566E2F8057B100E806CF /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3F92566F2F8057B100E806CF /* CoreData.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */

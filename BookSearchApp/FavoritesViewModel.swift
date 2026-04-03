@@ -1,5 +1,6 @@
 import Foundation
 import CoreData
+import Combine
 
 class FavoritesViewModel: ObservableObject {
     @Published var favorites: [BookEntity] = []
